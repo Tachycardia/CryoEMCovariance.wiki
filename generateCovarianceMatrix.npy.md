@@ -21,4 +21,8 @@ Return Type: np.array
 Computes the covariance matrix given a list of paths to (npy files) distance difference matrices
 
 Parameters:
-* npyList(str) - 
+* npyList(np.array(str)) - A list of strings containing paths to npy files
+
+Return: covarianceMatrix
+
+Return Type: 2D np.array
