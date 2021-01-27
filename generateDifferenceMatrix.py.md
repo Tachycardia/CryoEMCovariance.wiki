@@ -1,7 +1,9 @@
-Takes in two distance matrices in .npy format and calculates the difference between them. Saves the resulting distance difference matrix in .npy format. The name of the output file will be of the form <PDB Name 1>_Minus_<PDB Name 2>.npy.
-
 ## Distance Difference Matrices
 Distance difference matrices are simply the difference between two distance matrices. The distance matrices must have the same dimensions. The resulting distance difference matrix will also have the same dimensions.
+
+## GenerateDifferenceMatrix
+
+Takes in two distance matrices in .npy format and calculates the difference between them. Saves the resulting distance difference matrix in .npy format. The name of the output file will be of the form <PDB Name 1>_Minus_<PDB Name 2>.npy.
 
 ### generateMatrix(self, npy1, npy2, path=None)
 Calculates a difference matrix from the passed distance matrix. Saves it as a .npy file.
