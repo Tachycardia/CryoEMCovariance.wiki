@@ -6,7 +6,7 @@ Distance matrices are matrices that contain the distances between each amino aci
 
 ### generateMatrix(self, pdb, processQuantity, path=None)
 
-Generates a distance matrix based off of the pdb file passed.
+Generates a distance matrix based off of the pdb file passed. Saves it as an .npy file.
 
 Parameters: 
 * pdb(str) - String containing the name of the pdb file for which to generate the matrix
