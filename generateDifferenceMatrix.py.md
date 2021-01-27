@@ -1,5 +1,5 @@
 ## Distance Difference Matrices
-Distance difference matrices are simply the difference between two distance matrices. The distance matrices must have the same dimensions. The resulting distance difference matrix will also have the same dimensions.
+Distance difference matrices are simply the difference between two distance matrices. The distance matrices must have the same dimensions. The resulting distance difference matrix will also have the same dimensions. Each axis of a distance difference matrix has indices, each corresponding to a residue.
 
 ## GenerateDifferenceMatrix
 
