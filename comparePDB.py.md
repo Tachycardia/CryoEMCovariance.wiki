@@ -1,0 +1,18 @@
+## ComparePDB
+
+### compare(self, pdbList, strip, inPath=None, outPath=None)
+
+Takes in a list of paths to pdb files, compares the _n_ number of passed pdb files and keeps only the rows pertaining to common residues (residues that are shared between all pdb files passed to compare()). Also removes side chains to reduce computations. Pdb files that are outputted as <pdb>Formatted.pdb (via pdbReader.py)
+
+Parameters:
+* pdbList(1-D array_like(str)) - A list of strings containing the name of the pdb files to be compared
+* strip(Boolean) - Boolean which, if true, has the script remove side chains from the pdb files to minimize computations
+* inPath(str) - String that specifies which path in which the pdb files exist. If none is specified, the current working directory is used
+* outPath(str) - String that specifies which path to which the results will be outputted. If none is specified, the current working directory is used
+
+### convertAminoAcidSeq(self, pdbFrame)
+
+Converts the given DataFrame object to an amino acid sequence (Based off of the one letter protein sequence code).
+
+Parameters:
+* pdbFrame(DataFrame) - Pandas DataFrame object containing the data from the formatted pdb file
