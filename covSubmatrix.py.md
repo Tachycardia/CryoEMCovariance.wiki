@@ -16,8 +16,8 @@ Parameters:
 * outputDirectory(str) - String containing a path to a directory where the results will be outputted
 * residuePairList(str) - String containing a list of residue pairs for which covariance submatrices will be generated
 * allResidues(Boolean) - If True, generates covariance submatrices for all residue pairs in covMatrix, if False, only generates covariance submatrices based off of input in residuePairList
-* baseDirectory(str) - 
-* scale(int) - 
+* baseDirectory(str) - String containing the header path to the outputDirectory (if specified) or the cov
+* scale(int) - Integer that specifies the scale of the binning of the original distance difference matrices. This is used to correctly map the between the indices of covMap and the indices of covMatrix
 
 Return:
 * subMatrix(2D np.array) - One covariance submatrix (returned when only one residue pair is specified)
