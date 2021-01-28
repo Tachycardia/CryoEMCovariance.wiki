@@ -9,3 +9,7 @@ Parameters:
 * pdbFrame(DataFrame) - The "formatted" DataFrame (DataFrame stripped to only lines pertaining to common residues)
 * autoName(Boolean) - Boolean, if true, will automatically name the pdb file in the format of '<pdb filename>Formatted.pdb'
 
+Return: fileName - Name of the pdb file created
+
+Return Type: str
+
