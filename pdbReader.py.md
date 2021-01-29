@@ -35,4 +35,19 @@ Return: pdbCSV - String specifying path to the resulting csv file
 
 Return Type: str
 
+### lineToCSV(self, line)
+
+Converts a line from pdb format into a csv format for easy Pandas reading. Uses hard-coded character positions from the format detailed in the [Protein Data Bank documentation](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html) to discern between different properties (called Data Types in the PDB format documentation).
+
+Parameters:
+* line(str) - String of one row from a pdb file
+
+Return: csvFormattedString - String where all PDB Data Types are listed delimited by a comma
+
+Return Type: str
+
+### PDBFormatLine(self, row)
+
+Converts a Pandas DataFrame row to PDB format
+
 
