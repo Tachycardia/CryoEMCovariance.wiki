@@ -30,4 +30,4 @@ Parameters:
 
 Return: matrixRow
 
-Return Type: np.array
+Return Type: numpy.array
