@@ -25,7 +25,7 @@ Runs the distance calculation for one amino acid against all other amino acids.
 Stores distances in np array and returns
 
 Parameters:
-* pdbFrame(Dataframe) - Dataframe (from Pandas) containing formatted information on each residue from the pdb file
+* pdbFrame(pandas.Dataframe) - Dataframe (from Pandas) containing formatted information on each residue from the pdb file
 * index1(int) - The index of the residue to which the distance calculations will be relative
 
 Return: matrixRow
