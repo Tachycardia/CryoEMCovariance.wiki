@@ -12,7 +12,7 @@ Parameters:
 
 ### convertAminoAcidSeq(self, pdbFrame)
 
-Converts the given DataFrame object to an amino acid sequence (Based off of the one letter protein sequence code).
+Converts the given Pandas DataFrame object to an amino acid sequence (Based off of the one letter protein sequence code).
 
 Parameters:
-* pdbFrame(DataFrame) - Pandas DataFrame object containing the data from the formatted pdb file
+* pdbFrame(pandas.DataFrame) - Pandas DataFrame object containing the data from the formatted pdb file
