@@ -73,4 +73,11 @@ Return Type: str
 
 ### nSpaces(self, n)
 
+Helper method that returns a string with _n_ spaces
 
+Parameters:
+* n(int) - Integer that determines how many spaces are in the resulting String
+
+Return: spaces - String consisting of the specified number of spaces
+
+Return Type: str
