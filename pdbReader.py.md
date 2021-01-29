@@ -57,5 +57,20 @@ Return: formattedLine - The row converted into PDB format
 
 Return Type: str
 
+### formatField
+
+Helper method for formatting individual fields (PDB Data Types).
+Formats field such that the text is aligned to a specified side, then adds spaces as padding.
+
+Parameters:
+* field(str) - String to be formatted
+* totalLength(int) - The total length of the final String (determines how much padding is necessary)
+* alignment(str) - Determines which side of the String the text will be aligned to (possible inputs are: 'left', 'right', and 'letterCenter'
+
+Return: newField - The resulting formatted String
+
+Return Type: str
+
+### nSpaces(self, n)
 
 
