@@ -6,7 +6,7 @@ A compilation of useful functions for reading/writing from/to PDB files.
 
 Parameters:
 * pdb(str) - Name of the pdb file to be converted a Pandas DataFrame
-* pdbFrame(DataFrame) - The "formatted" DataFrame (DataFrame stripped to only lines pertaining to common residues)
+* pdbFrame(pandas.DataFrame) - The "formatted" DataFrame (DataFrame stripped to only lines pertaining to common residues)
 * autoName(Boolean) - Boolean, if true, will automatically name the pdb file in the format of '<pdb filename>Formatted.pdb'
 
 Return: fileName - Name of the pdb file created
@@ -22,7 +22,7 @@ Parameters:
 
 Return: pdbFrame - Pandas DataFrame containing data from the given pdb file
 
-Return Type: DataFrame
+Return Type: pandas.DataFrame
 
 ### PDBToCSV(self, pdb)
 
@@ -48,6 +48,14 @@ Return Type: str
 
 ### PDBFormatLine(self, row)
 
-Converts a Pandas DataFrame row to PDB format
+Converts a Pandas DataFrame row to PDB format.
+
+Parameters:
+* row(pandas.Series) - Pandas Series containing a DataFrame formatted row of a PDB file
+
+Return: formattedLine - The row converted into PDB format
+
+Return Type: str
+
 
 
