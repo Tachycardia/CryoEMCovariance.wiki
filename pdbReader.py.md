@@ -48,7 +48,7 @@ Return Type: str
 
 ### PDBFormatLine(self, row)
 
-Converts a Pandas DataFrame row to PDB format.
+Converts a Pandas DataFrame row to PDB format. Uses the format detailed in [Protein Data Bank documentation](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html), ensuring that spacing and text alignment conforms depending on the corresponding PDB Data Type.
 
 Parameters:
 * row(pandas.Series) - Pandas Series containing a DataFrame formatted row of a PDB file
