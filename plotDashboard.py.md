@@ -68,3 +68,36 @@ Parameters:
 Return: scaledRangeDict - Dictionary mapping (keys) indices (int) of the unscaled matrix to the binned index ranges (str) of the scaled matrix (values)
 
 Return Type: dict{oldIndices, binIndexRange}
+
+### bkapp(self, doc)
+
+Plots the given data. Organizes the plots into an interactive Bokeh dashboard along with Python callbacks.
+
+Return: N/A
+
+Return Type: N/A
+
+The following are the Python callback functions written as part of bkapp():
+
+#### patchMatrixValues(newMatrix, source=source)
+
+General helper method that takes a flattened matrix (a 2D matrix that is put into a 1D array_like object in row-major format) and updates the plot to its values.
+
+Parameters:
+* newMatrix(np.array) - The flattened matrix to be displayed on the plot
+* source(bokeh.models.ColumnDataSource) - The ColumnDataSource corresponding to the plot to be patched
+
+#### sliderCallback(attr, old, new)
+
+Changes the distance difference matrix displayed based off of the index that the slider is set to. Helper method intended to be called when the value on a slider changes.
+
+Parameters:
+* old(int) - The previous slider value
+* new(int) - The current/new slider value
+
+#### clickCallback(event)
+
+Double click callback for moving from distance difference matrices to covariance submatrices
+
+Parameters:
+* event(
