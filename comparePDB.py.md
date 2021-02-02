@@ -1,8 +1,20 @@
 ## ComparePDB
 
+Class that houses functions for comparing PDB files.
+
+### \_\_init\_\_(self)
+
+Initialization function. Handles CLI inputs, instantiates a logger, and calls ``compare()`` if called directly from the ``comparePDB.py`` script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
+
+Parameters: N/A
+
+Return: N/A
+
+Return Type: N/A
+
 ### compare(self, pdbList, strip, inPath=None, outPath=None)
 
-Takes in a list of paths to pdb files, compares the _n_ number of passed pdb files and keeps only the rows pertaining to common residues (residues that are shared between all pdb files passed to compare()). Also removes side chains to reduce computations. Pdb files that are outputted as '<pdb filename>Formatted.pdb' (via pdbReader.py)
+Takes in a list of paths to pdb files, compares the _n_ number of passed pdb files and keeps only the rows pertaining to common residues (residues that are shared between all pdb files passed to compare()). Also removes side chains to reduce computations. Pdb files that are outputted as '<pdb filename>Formatted.pdb' (via pdbReader.py).
 
 Parameters:
 * pdbList(1-D array_like(str)) - A list of strings containing the name of the pdb files to be compared
