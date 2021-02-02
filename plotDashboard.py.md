@@ -102,4 +102,31 @@ Click callback for moving from distance difference matrices to covariance submat
 Parameters:
 * event(bokeh.events.Tap) - The event passed from clicking/tapping on the dashboard/plot
 
+#### ddCallback(event)
+
+Shows current distance difference matrix if not already shown.
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Show Distance Difference" button
+
+#### resetCallback(event)
+
+Resets display to the 0th index distance difference matrix
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Reset" button
+
+#### forwardCallback(event)
+
+Moves DD Index (index used to track which distance difference matrix is currently being displayed) forward by 1 and displays DD matrix
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Forward" button
+
+#### backwardCallback(event)
+
+Moves DD Index (index used to track which distance difference matrix is currently being displayed) backward by 1 and displays DD matrix
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Back" button
 
