@@ -97,7 +97,9 @@ Parameters:
 
 #### clickCallback(event)
 
-Double click callback for moving from distance difference matrices to covariance submatrices
+Click callback for moving from distance difference matrices to covariance submatrices. When a click occurs when the dashboard is not in "queue mode", clickCallback() calls a covariance submatrix calculation for the covariance submatrix corresponding to the point/bin that is clicked. Conversely, when a click occurs and the dashboard is in "queue mode", the covariance submatrix corresponding to the clicked point/bin is instead added to a list/queue of covariance submatrices that will all be calculated whenever the "queue mode" ends.
 
 Parameters:
-* event(
+* event(bokeh.events.Tap) - The event passed from clicking/tapping on the dashboard/plot
+
+
