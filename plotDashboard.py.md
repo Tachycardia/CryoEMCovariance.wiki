@@ -130,3 +130,29 @@ Moves DD Index (index used to track which distance difference matrix is currentl
 Parameters:
 * event(bokeh.events.ButtonClick) - The event passed from clicking the "Back" button
 
+#### forwardQCallback(event)
+
+Moves down the queue to display the next covariance submatrix (for Queue Display)
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Forward" button under the Queue Display
+
+#### backwardQCallback(event)
+
+Moves up the queue to display the previous covariance submatrix (for Queue Display)
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Back" button under the Queue Display
+
+#### queueCallback(event)
+
+Toggles "Queue Mode" for the residue pairs/ranges
+
+Parameters:
+* event(bokeh.events.ButtonClick) - The event passed from clicking the "Queue" button under the Distance Difference Matrix Display
+
+#### zoomSelectCallback(event, matrixType="dd")
+
+Parameters:
+* event(bokeh.events.SelectionGeometryEvent) - The event passed from selecting a region using the BoxSelectTool
+* matrixType(str) - String intended to be used to differentiate between SelectionGeometryEvents in the Distance Difference Matrix plot and in the Queue plot
