@@ -1,7 +1,7 @@
 ## EnhanceTool(Tool)
 
 Class the imports TypeScript code for a custom tool: EnhanceTool.
-This tool lets the user create a rectangular selection area that specifies a range of residue pairs to be displayed at a higher resolution. (In other words, it takes the range of residues and redisplays the plot so it shows only this range of residues at the given resolution. In this way, it "enhances" the region.)
+This tool lets the user create a rectangular selection area that specifies a range of residue pairs to be displayed at a higher resolution. EnhanceTool extends BoxSelectTool, being similar except for the lack of gray overlay over non-selected parts of a given plot.
 
 ## DashboardServer
 
@@ -153,6 +153,8 @@ Parameters:
 
 #### zoomSelectCallback(event, matrixType="dd")
 
+"Enhances" the selected region by taking the range of residues and redisplays the plot so it shows only this range of residues at the given resolution
+
 Parameters:
-* event(bokeh.events.SelectionGeometryEvent) - The event passed from selecting a region using the BoxSelectTool
+* event(bokeh.events.SelectionGeometryEvent) - The event passed from selecting a region using the EnhanceTool
 * matrixType(str) - String intended to be used to differentiate between SelectionGeometryEvents in the Distance Difference Matrix plot and in the Queue plot
