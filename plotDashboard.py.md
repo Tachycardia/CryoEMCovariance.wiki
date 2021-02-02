@@ -14,5 +14,57 @@ Initialization function that handles command line input if the script is called 
 Parameters:
 * basePath(str) - The header path that is common to and precedes all input files
 * npyPath(str) - The header path that is common to and precedes all of the .npy file paths
-* covMapDict(dict{}) - 
+* covMapDict(dict{}) - A dictionary mapping where covariance indices are the keys and residue pairs are the values
+* scale(int) - Integer that, if specified, will have the script rescale the matrix to a length equal to the scale
 
+Return: N/A
+
+Return Type: N/A
+
+### returnServer(self)
+
+Server Accessor Method
+
+Parameters: N/A
+
+Return: self.server - The global instance of the bokeh server
+
+Return Type: bokeh.server.Server
+
+### rescaleMatrix(self, npy, length)
+
+Parameters:
+* npy(2D np.array) - The matrix to be rescaled (must be a square matrix)
+* length(int) - The desired length (of both axes) of the resulting rescaled matrix
+
+Return:
+* matrix - The rescaled matrix
+* indexDict - Dictionary mapping (keys) indices of the unscaled matrix to the bins of the scaled matrix (values)
+
+Return Type: 
+* 2D np.array
+* dict{oldIndices, scaledBins}
+
+### partitionIndices(self, numElements, numBins, offset=0)
+
+Helper methods that partitions the indices into bins given the total number of elements and the total number of bins to scale down to
+
+Parameters:
+* numElements(int) - The number of total elements
+* numBins(int) - The desired number of bins
+* offset(int) - Integer that specifies an additional difference between the first index and 0. Otherwise, the indices will start at 0.
+
+Return: indexDict - Dictionary mapping (keys) indices (int) of the unscaled matrix to the bins (list(int)) of the scaled matrix (values)
+
+Return Type: dict{oldIndices, scaledBins}
+
+### serializeIndexDict(self, indexDict)
+
+Serializes the range of each column in an ``indexDict`` and returns a dictionary with the format: Key: Column Number, Value (String): '(minIndex, maxIndex)'. ``scaledRangeDict`` differs from ``indexDict`` in that in the ``indexDict`` the values are lists of integers, while in ``scaledRangeDict``, the values are strings containing the minimum and maximum index.
+
+Parameters:
+* indexDict(dict{oldIndices, scaledBins}) - Dictionary mapping (keys) indices of the unscaled matrix to the bins of the scaled matrix (values)
+
+Return: scaledRangeDict - Dictionary mapping (keys) indices (int) of the unscaled matrix to the binned index ranges (str) of the scaled matrix (values)
+
+Return Type: dict{oldIndices, binIndexRange}
