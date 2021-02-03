@@ -2,6 +2,10 @@
 
 A compilation of useful functions for reading/writing from/to PDB files.
 
+### \_\_init\_\_(self)
+
+Initialization function. Handles CLI inputs and instantiates a logger when the PDBReader class is instantiated.
+
 ### DataFrameToPDB(self, pdb, pdbFrame, autoName=True)
 
 Parameters:
