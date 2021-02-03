@@ -6,6 +6,10 @@ Covariance matrices are axes where each index corresponds to a residue pair. A c
 
 Takes in the mapping from rows/columns of the covariance matrix of the residue pairs, the covariance matrix, and a given residue pair. This script takes the given residue pair and extracts only the covariance values corresponding to that residue pair. Forms a new submatrix and outputs that to an .npy file.
 
+### \_\_init\_\_(self)
+
+Initialization function. Handles CLI inputs and instantiates a logger if called directly from the covSubmatrix.py script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
+
 ### generateSubmatrix(self, covMatrix, covMap, outputDirectory=None, residuePairList=None, allResidues=True, baseDirectory=None, scale=None)
 
 Generates a submatrix for the given residuePair from the given covMatrix.
