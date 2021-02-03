@@ -6,6 +6,10 @@ Distance matrices are matrices that contain the distances between each amino aci
 
 This script takes in a formatted PDB file that has already been stripped down to alpha carbons and then calculates the corresponding distance matrix. It then outputs an .npy matrix containing the distance matrix in the form <PDB File Name>FormattedDistanceMatrix.npy.
 
+### \_\_init\_\_(self)
+
+Initialization function. Handles CLI inputs and instantiates a logger if called directly from the ``generateDistanceMatrix.py`` script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
+
 ### generateMatrix(self, pdb, processQuantity, path=None)
 
 Generates a distance matrix based off of the pdb file passed. Saves it as an .npy file.
