@@ -5,6 +5,10 @@ Distance difference matrices are simply the difference between two distance matr
 
 Takes in two distance matrices in .npy format and calculates the difference between them. Saves the resulting distance difference matrix in .npy format. The name of the output file will be of the form <PDB Name 1>_Minus_<PDB Name 2>.npy.
 
+### \_\_init\_\_(self)
+
+Initialization function. Handles CLI inputs and instantiates a logger if called directly from the ``generateDifferenceMatrix.py`` script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
+
 ### generateMatrix(self, npy1, npy2, path=None)
 Calculates a difference matrix from the passed distance matrix. Saves it as a .npy file.
 
