@@ -2,6 +2,10 @@
 
 Takes in a matrix it and plots it such that for a given point on the matrix, the indices correspond to its position alongside each respective axis and the magnitude is depicted through color. 
 
+### \_\_init\_\_(self)
+
+Initialization function. Handles CLI inputs and instantiates a logger if called directly from the ``plotGenerator.py`` script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
+
 ### rescaleMatrix(self, npy, length)
 
 Rescales a matrix to the specified dimensions by rasterizing the matrix and then averaging the color values of pixels.
