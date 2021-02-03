@@ -8,7 +8,7 @@ Takes in the mapping from rows/columns of the covariance matrix of the residue p
 
 ### \_\_init\_\_(self)
 
-Initialization function. Handles CLI inputs and instantiates a logger if called directly from the covSubmatrix.py script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
+Initialization function. Handles CLI inputs and instantiates a logger if called directly from the ``covSubmatrix.py`` script. If instantiated in another script, sets up logging (inheriting loggers from a super class if exists).
 
 ### generateSubmatrix(self, covMatrix, covMap, outputDirectory=None, residuePairList=None, allResidues=True, baseDirectory=None, scale=None)
 
