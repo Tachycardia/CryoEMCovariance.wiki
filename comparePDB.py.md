@@ -16,6 +16,8 @@ Return Type: N/A
 
 Takes in a list of paths to pdb files, compares the _n_ number of passed pdb files and keeps only the rows pertaining to common residues (residues that are shared between all pdb files passed to ``compare()``). Also removes side chains to reduce computations. Pdb files that are outputted as '<pdb filename>Formatted.pdb' (via pdbReader.py).
 
+Instantiates the [PDBReader](https://github.com/Tachycardia/CryoEMCovariance/wiki/PDBReader.py) object for PDB/DataFrame conversions.
+
 Parameters:
 * pdbList(1-D array_like(str)) - A list of strings containing the name of the pdb files to be compared
 * strip(Boolean) - Boolean which, if true, has the script remove side chains from the pdb files to minimize computations
