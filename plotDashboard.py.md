@@ -73,6 +73,8 @@ Return Type: dict{oldIndices, binIndexRange}
 
 Plots the given data. Organizes the plots into an interactive Bokeh dashboard along with Python callbacks.
 
+Instantiates [CovSubmatrix](https://github.com/Tachycardia/CryoEMCovariance/wiki/covSubmatrix.py) for creating covariance submatrices in Python callbacks (such as ``clickCallback()``).
+
 Return: N/A
 
 Return Type: N/A
