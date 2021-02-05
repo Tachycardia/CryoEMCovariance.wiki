@@ -14,6 +14,8 @@ Initialization function. Handles CLI inputs and instantiates a logger if called 
 
 Generates a distance matrix based off of the pdb file passed. Saves it as an .npy file.
 
+Instantiates [PDBReader](https://github.com/Tachycardia/CryoEMCovariance/wiki/PDBReader.py) for converting PDB files to pandas.DataFrames.
+
 Parameters: 
 * pdb(str) - String containing the name of the pdb file for which to generate the matrix
 * processQuantity(int) - Integer specifying how many parallel processes to use in the calculation 
