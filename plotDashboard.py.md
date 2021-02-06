@@ -47,7 +47,7 @@ Return Type:
 
 ### partitionIndices(self, numElements, numBins, offset=0)
 
-Helper methods that partitions the indices into bins given the total number of elements and the total number of bins to scale down to
+Helper method that partitions the indices into bins given the total number of elements and the total number of bins to scale down to
 
 Parameters:
 * numElements(int) - The number of total elements
